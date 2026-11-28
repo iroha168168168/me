@@ -3,28 +3,9 @@
 title: 相談支援事業所イロハ
 ---
 
+# [相談支援事業所イロハ](https://iroha168168168.github.io/me/company/)
+
 地域移行・地域定着支援 / 特定相談支援 / 障害児相談支援
 
-profile
+[イロハについて →](https://iroha168168168.github.io/me/company/)
 
-米村 正広
-
-相談支援専門員
-
-加古川市平岡町新在家1951-12
-
-services
-
-医療的ケア児等コーディネーター養成研修
-
-行動援護従事者養成研修
-
-精神障害者地域移行支援研修
-
-contact
-
-[電話](tel:+817094441680)
-
-[メール](mailto:168.desu@proton.me)
-
-[Web](https://iroha168168168.github.io/me/)
