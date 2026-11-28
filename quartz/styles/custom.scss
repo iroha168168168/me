@@ -1,13 +1,122 @@
-@use "./variables.scss" as *;
 
-// put your custom CSS here!
-footer {
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+
+:root {
+  --bg-color: #ffffff;
+  --text-color: #111111;
+  --accent-color: #0055FF;
+  --divider-color: #eeeeee;
+  --muted-color: #888888;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #111111;
+    --text-color: #eeeeee;
+    --accent-color: #3388FF;
+    --divider-color: #333333;
+  }
+}
+
+body {
+  background: var(--bg-color) !important;
+  color: var(--text-color) !important;
+  font-family: 'JetBrains Mono', monospace !important;
+}
+
+.page {
+  max-width: 100% !important;
+}
+
+.sidebar,
+.page-header,
+footer,
+.breadcrumb-container,
+.graph,
+.backlinks,
+.toc {
   display: none !important;
 }
-h2, h3, h4, h5, h6 {
-  color: gray;
-  font-size: 1.1rem;
-  font-weight: normal;
-  letter-spacing: 0.05em;
+
+.center {
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
 }
+
+article {
+  max-width: 540px !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  font-family: 'JetBrains Mono', monospace !important;
+}
+
+article h1.article-title {
+  display: none !important;
+}
+
+.raw-container {
+  font-family: 'JetBrains Mono', monospace;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 80px 20px 120px;
+  letter-spacing: -0.02em;
+  color: var(--text-color);
+  font-size: 14px;
+}
+
+.raw-container,
+.raw-container p,
+.raw-container div,
+.raw-container span,
+.raw-container a {
+  font-size: 14px;
+}
+
+.raw-container a {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+.raw-container a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.section-title {
+  display: block;
+  font-size: 11px !important;
+  font-weight: 700;
+  color: var(--muted-color);
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.block {
+  margin-bottom: 20px;
+}
+
+.divider {
+  margin: 18px 0;
+  color: var(--divider-color);
+  user-select: none;
+}
+
+.slash {
+  color: var(--muted-color);
+  margin-right: 4px;
+}
+
+.footer {
+  margin-top: 60px;
+  color: var(--muted-color);
+}
+
+@media (max-width: 600px) {
+  .raw-container {
+    padding: 55px 22px 80px;
+  }
+}
+
 
