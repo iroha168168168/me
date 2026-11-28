@@ -1,55 +1,128 @@
 
----
-title: Company
----
+<style>
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
 
-# Company
+:root {
+  --bg-color: #ffffff;
+  --text-color: #111111;
+  --accent-color: #0055FF;
+  --divider-color: #eeeeee;
+  --muted-color: #888888;
+  --font-mono: 'JetBrains Mono', monospace;
+}
 
-相談支援事業所イロハ
-/ IROHA
+.raw-container {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 80px 20px 120px;
+  letter-spacing: -0.02em;
+  color: var(--text-color);
+}
 
-—
+.raw-container a {
+  color: var(--accent-color);
+  text-decoration: none;
+}
 
-**Location**
+.raw-container a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 
-兵庫県加古川市平岡町新在家1951-12
+.section-title {
+  display: block;
+  font-size: 11px;
+  font-weight: bold;
+  color: var(--muted-color);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
 
-**Consultation Support Specialist**
+.block {
+  margin-bottom: 20px;
+}
 
-米村 正広
-/ 相談支援専門員
+.divider {
+  margin: 18px 0;
+  color: var(--divider-color);
+}
 
-—
+.slash {
+  color: var(--muted-color);
+  margin-right: 4px;
+}
 
-**Services**
+.footer {
+  margin-top: 60px;
+  color: var(--muted-color);
+  font-size: 12px;
+}
 
-– 地域移行支援・地域定着支援
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #111111;
+    --text-color: #eeeeee;
+    --accent-color: #3388FF;
+    --divider-color: #333333;
+  }
+}
+</style>
 
-– 特定相談支援
+<div class="raw-container">
 
-– 障害児相談支援
+  <div class="block">
+    <span class="section-title">Company</span>
+    相談支援事業所イロハ<br>
+    <span class="slash">/</span>IROHA
+  </div>
 
-—
+  <div class="divider">—</div>
 
-**Training**
+  <div class="block">
+    <span class="section-title">Location</span>
+    加古川市平岡町新在家1951-12
+  </div>
 
-– 医療的ケア児等コーディネーター養成研修
+  <div class="block">
+    <span class="section-title">Consultation Support Specialist</span>
+    米村 正広<br>
+    <span class="slash">/</span>相談支援専門員
+  </div>
 
-– 行動援護従事者養成研修
+  <div class="divider">—</div>
 
-– 精神障害者地域移行支援研修
+  <div class="block">
+    <span class="section-title">Services</span>
+    – 地域移行支援・地域定着支援<br>
+    – 特定相談支援<br>
+    – 障害児相談支援
+  </div>
 
-—
+  <div class="divider">—</div>
 
-**Contact**
+  <div class="block">
+    <span class="section-title">Training</span>
+    – 医療的ケア児等コーディネーター養成研修<br>
+    – 行動援護従事者養成研修<br>
+    – 精神障害者地域移行支援研修
+  </div>
 
-[070-9444-1680](tel:+817094441680)
+  <div class="divider">—</div>
 
-[168.desu@proton.me](mailto:168.desu@proton.me)
+  <div class="block">
+    <span class="section-title">Contact</span>
+    <a href="tel:+817094441680">070-9444-1680</a><br>
+    <a href="mailto:168.desu@proton.me">168.desu@proton.me</a>
+  </div>
 
-—
+  <div class="block">
+    <span class="section-title">Website</span>
+    <a href="https://iroha168168168.github.io/me/">iroha168168168.github.io/me/</a>
+  </div>
 
-**Website**
+</div>
 
-[相談支援事業所イロハ](https://iroha168168168.github.io/me/)
 
