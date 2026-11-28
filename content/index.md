@@ -16,4 +16,4 @@ title: Index
 – 特定相談支援
 
 – 障害児相談支援
-[Company](/me/company/)
+<p>[Company](/me/company/)</p>
