@@ -7,9 +7,7 @@ title: Index
 
   <div class="block">
     <span class="section-title">Company</span>
-    <a href="/me/company/">
-      相談支援事業所イロハ
-    </a><br>
+    [[company|相談支援事業所イロハ →]]<br>
     <span class="slash">/</span>IROHA
   </div>
 
@@ -22,8 +20,5 @@ title: Index
     – 障害児相談支援
   </div>
 
-  <div class="block">
-    <a href="/me/company/">Company →</a>
-  </div>
-
 </div>
+
