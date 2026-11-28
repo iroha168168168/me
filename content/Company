@@ -1,75 +1,7 @@
 
-<style>
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
-
-:root {
-  --bg-color: #ffffff;
-  --text-color: #111111;
-  --accent-color: #0055FF;
-  --divider-color: #eeeeee;
-  --muted-color: #888888;
-  --font-mono: 'JetBrains Mono', monospace;
-}
-
-.raw-container {
-  font-family: var(--font-mono);
-  font-size: 14px;
-  line-height: 1.6;
-  max-width: 500px;
-  margin: 0 auto;
-  padding: 80px 20px 120px;
-  letter-spacing: -0.02em;
-  color: var(--text-color);
-}
-
-.raw-container a {
-  color: var(--accent-color);
-  text-decoration: none;
-}
-
-.raw-container a:hover {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
-.section-title {
-  display: block;
-  font-size: 11px;
-  font-weight: bold;
-  color: var(--muted-color);
-  text-transform: uppercase;
-  margin-bottom: 4px;
-}
-
-.block {
-  margin-bottom: 20px;
-}
-
-.divider {
-  margin: 18px 0;
-  color: var(--divider-color);
-}
-
-.slash {
-  color: var(--muted-color);
-  margin-right: 4px;
-}
-
-.footer {
-  margin-top: 60px;
-  color: var(--muted-color);
-  font-size: 12px;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg-color: #111111;
-    --text-color: #eeeeee;
-    --accent-color: #3388FF;
-    --divider-color: #333333;
-  }
-}
-</style>
+---
+title: Company
+---
 
 <div class="raw-container">
 
@@ -105,9 +37,9 @@
 
   <div class="block">
     <span class="section-title">Training</span>
-    – 医療的ケア児等コーディネーター養成研修<br>
-    – 行動援護従事者養成研修<br>
-    – 精神障害者地域移行支援研修
+    – 医療的ケア児等コーディネーター養成研修受講<br>
+    – 行動援護従事者養成研修受講<br>
+    – 精神障害者地域移行支援研修受講
   </div>
 
   <div class="divider">—</div>
@@ -123,6 +55,8 @@
     <a href="https://iroha168168168.github.io/me/">iroha168168168.github.io/me/</a>
   </div>
 
+  <div class="footer">
+    <a href="/me/">← Index</a>
+  </div>
+
 </div>
-
-
