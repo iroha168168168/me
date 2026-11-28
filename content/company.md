@@ -8,7 +8,7 @@ title: Company
   <div class="block">
     <span class="section-title">Company</span>
     相談支援事業所イロハ<br>
-    <span class="slash">/</span>IROHA
+    <span class="slash">/</span>一般社団法人Jobs
   </div>
 
   <div class="divider">—</div>
