@@ -54,9 +54,6 @@ title: Company
     <span class="section-title">Website</span>
     <a href="https://iroha168168168.github.io/me/">iroha168168168.github.io/me/</a>
   </div>
-
-  <div class="footer">
-    <a href="/me/">← Index</a>
-  </div>
-
+<div class="footer">
+  <a href="https://iroha168168168.github.io/me/">← Index</a>
 </div>
