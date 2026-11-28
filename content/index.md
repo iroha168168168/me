@@ -1,11 +1,29 @@
 
 ---
-title: 相談支援事業所イロハ
+title: Index
 ---
 
-# [相談支援事業所イロハ](https://iroha168168168.github.io/me/company/)
+<div class="raw-container">
 
-地域移行・地域定着支援 / 特定相談支援 / 障害児相談支援
+  <div class="block">
+    <span class="section-title">Company</span>
+    <a href="/me/company/">
+      相談支援事業所イロハ
+    </a><br>
+    <span class="slash">/</span>IROHA
+  </div>
 
-[イロハについて →]([[(https://github.com/iroha168168168/me/blob/v5/content/Company))](https://github.com/iroha168168168/me/blob/v5/content/Company)]
+  <div class="divider">—</div>
 
+  <div class="block">
+    <span class="section-title">Services</span>
+    – 地域移行支援・地域定着支援<br>
+    – 特定相談支援<br>
+    – 障害児相談支援
+  </div>
+
+  <div class="block">
+    <a href="/me/company/">Company →</a>
+  </div>
+
+</div>
